@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:02:59.371595Z",
+  "generatedAt": "2026-12-01T21:39:20.765226Z",
   "owner": "videha-ejournal",
-  "reviewCount": 26,
+  "reviewCount": 27,
   "instructions": "Machine-verifiable fields are automatic. Edit data/federated-pdf-metadata.json only where scholarly metadata needs an editorial decision.",
   "items": [
     {
@@ -236,6 +236,15 @@
       "path": "Natak_Katha_Sansar_Teaching_English.pdf",
       "suggestedTitle": "Natak Katha Sansar Teaching English",
       "sha256": "15c22be0c56a43da142a42a69ba893a6769cc6bf53709008a7b92a50ebec90ab",
+      "hashStatus": "verified",
+      "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
+    },
+    {
+      "key": "videha-ejournal/videha-repository:Videha_English_Maithili_WordNet.pdf",
+      "repository": "videha-ejournal/videha-repository",
+      "path": "Videha_English_Maithili_WordNet.pdf",
+      "suggestedTitle": "Videha English Maithili WordNet",
+      "sha256": "fb03208a833fecf536b242d105b44d4ce0a8f31b42580757532dd314a3230037",
       "hashStatus": "verified",
       "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
     }
