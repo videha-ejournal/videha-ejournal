@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:39:20.765226Z",
+  "generatedAt": "2026-12-03T02:45:26.847402Z",
   "owner": "videha-ejournal",
-  "reviewCount": 27,
+  "reviewCount": 29,
   "instructions": "Machine-verifiable fields are automatic. Edit data/federated-pdf-metadata.json only where scholarly metadata needs an editorial decision.",
   "items": [
     {
@@ -213,6 +213,24 @@
       "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
     },
     {
+      "key": "videha-ejournal/videha-repository:editorial_samagra_91.pdf",
+      "repository": "videha-ejournal/videha-repository",
+      "path": "editorial_samagra_91.pdf",
+      "suggestedTitle": "editorial samagra 91",
+      "sha256": "4d7df9eceb6a4b81f22b1b18fe162dd6c25e05d8c2dcb4c18379265ce5da631b",
+      "hashStatus": "verified",
+      "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
+    },
+    {
+      "key": "videha-ejournal/videha-repository:editorial_samagra_92.pdf",
+      "repository": "videha-ejournal/videha-repository",
+      "path": "editorial_samagra_92.pdf",
+      "suggestedTitle": "editorial samagra 92",
+      "sha256": "544d08e54e895378747e5808bfec583b4d9e4c8f34f653f58e53dd7b7ad62392",
+      "hashStatus": "verified",
+      "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
+    },
+    {
       "key": "videha-ejournal/videha-repository:katha_saar_Teaching_English.pdf",
       "repository": "videha-ejournal/videha-repository",
       "path": "katha_saar_Teaching_English.pdf",
@@ -244,7 +262,7 @@
       "repository": "videha-ejournal/videha-repository",
       "path": "Videha_English_Maithili_WordNet.pdf",
       "suggestedTitle": "Videha English Maithili WordNet",
-      "sha256": "fb03208a833fecf536b242d105b44d4ce0a8f31b42580757532dd314a3230037",
+      "sha256": "aa638d65cf94a318840253cd491a880f2bf20ed6202000918e024bc70f0bc701",
       "hashStatus": "verified",
       "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
     }
