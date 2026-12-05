@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:45:26.847402Z",
+  "generatedAt": "2026-12-05T12:18:18.345119Z",
   "owner": "videha-ejournal",
   "reviewCount": 29,
   "instructions": "Machine-verifiable fields are automatic. Edit data/federated-pdf-metadata.json only where scholarly metadata needs an editorial decision.",
@@ -262,7 +262,7 @@
       "repository": "videha-ejournal/videha-repository",
       "path": "Videha_English_Maithili_WordNet.pdf",
       "suggestedTitle": "Videha English Maithili WordNet",
-      "sha256": "aa638d65cf94a318840253cd491a880f2bf20ed6202000918e024bc70f0bc701",
+      "sha256": "813de26a82fe5e3cd7c3064215ae687cc771126c306d5d316cc6fc43083bab44",
       "hashStatus": "verified",
       "editorialDecision": "Review only if title, authorship, language, translation/editorship, edition or source relationships require scholarly correction."
     }
